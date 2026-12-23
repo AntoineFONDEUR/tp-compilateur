@@ -1,0 +1,6 @@
+sh> make compile
+sh> make test_00.ex
+sh> make MACHARGS="--debug" test_00.ex
+sh> make clean
+# the next command requires nasm and is not mandatory
+sh> make test_00 ; ./test_00
